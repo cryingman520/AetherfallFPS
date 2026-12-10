@@ -1,0 +1,136 @@
+Mods: {
+	AetherfallFPS: {
+		Keybinds.ToggleAetherfall.DisplayName: 切换 Aetherfall 3D 模式
+
+		Configs: {
+			AetherfallConfig: {
+				DisplayName: Aetherfall FPS 设置
+
+				QualityTier: {
+					Label: 画质档位 (0=低, 1=中, 2=高)
+					Tooltip: 控制渲染缩放比例、视距与光照质量。
+				}
+
+				BasicWetStone: {
+					Label: 基础湿石材质（兼容模式）
+					Tooltip: 如果进入 3D 时游戏闪退，可在进入前开启。用基础石材质代替高级湿石着色器，不改变其他特效的画质。
+				}
+
+				FieldOfView: {
+					Label: 垂直视场角 (FOV)
+					Tooltip: 3D 摄像机垂直视角范围。
+				}
+
+				MouseSensitivity: {
+					Label: 鼠标视角灵敏度
+					Tooltip: 键鼠模式下视角旋转速度。
+				}
+
+				TouchSensitivity: {
+					Label: 触屏视角灵敏度
+					Tooltip: 触屏右侧滑动旋转视角的灵敏度。
+				}
+
+				HeadBobbing: {
+					Label: 行走时镜头起伏
+					Tooltip: 开启后步行和冲刺时镜头轻轻起伏。关闭则保持稳定。
+
+				}
+
+				InvertY: {
+					Label: 反转垂直视角
+					Tooltip: 反转上下看的方向。
+				}
+
+				SafeAreaPaddingPx: {
+					Label: 屏幕安全区边距 (px)
+					Tooltip: 为圆角与挖孔屏预留的左右安全边距。
+				}
+
+				StormWeather: {
+					Label: 峡谷风暴
+					Tooltip: 启用阵雨、雷电和湿地光照，可切回晴朗暮色。
+				}
+
+				OpeningCameraPan: {
+					Label: 信号门开场运镜
+					Tooltip: 进入时镜头从灯笼缓缓转向谷地。移动或转动视角即可立即接管；关闭后开场视角保持静止。
+				}
+
+				ShowPerfHud: {
+					Label: 显示性能与诊断浮层
+					Tooltip: 显示 FPS、帧耗时、渲染分辨率、坐标与触控状态。
+				}
+
+				ShowEntryButton: {
+					Label: 显示泰拉内快捷入口按钮
+					Tooltip: 在泰拉瑞亚界面显示可点击按钮，移动端无需键盘即可进入 3D 模式。
+				}
+			}
+		}
+	}
+}
+
+// Keybinds.ToggleAetherfall.DisplayName: Toggle Aetherfall
+
+Configs: {
+	AetherfallConfig: {
+		// DisplayName: Aetherfall Config
+
+		QualityTier: {
+			// Label: Quality Tier
+			// Tooltip: ""
+		}
+
+		BasicWetStone: {
+			Label: 基础湿石材质（兼容模式）
+			Tooltip: 如果进入 3D 时游戏闪退，可在进入前开启。用基础石材质代替高级湿石着色器，不改变其他特效的画质。
+		}
+
+		FieldOfView: {
+			// Label: Field Of View
+			// Tooltip: ""
+		}
+
+		MouseSensitivity: {
+			// Label: Mouse Sensitivity
+			// Tooltip: ""
+		}
+
+		TouchSensitivity: {
+			// Label: Touch Sensitivity
+			// Tooltip: ""
+		}
+
+		HeadBobbing: {
+			Label: 行走时镜头起伏
+			Tooltip: 开启后步行和冲刺时镜头轻轻起伏。关闭则保持稳定。
+
+		}
+
+		InvertY: {
+			// Label: Invert Y
+			// Tooltip: ""
+		}
+
+		SafeAreaPaddingPx: {
+			// Label: Safe Area Padding Px
+			// Tooltip: ""
+		}
+
+		OpeningCameraPan: {
+			Label: 信号门开场运镜
+			Tooltip: 进入时镜头从灯笼缓缓转向谷地。移动或转动视角即可立即接管；关闭后开场视角保持静止。
+		}
+
+		ShowPerfHud: {
+			// Label: Show Perf Hud
+			// Tooltip: ""
+		}
+
+		ShowEntryButton: {
+			// Label: Show Entry Button
+			// Tooltip: ""
+		}
+	}
+}

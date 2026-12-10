@@ -1,0 +1,136 @@
+Mods: {
+	AetherfallFPS: {
+		Keybinds.ToggleAetherfall.DisplayName: Toggle Aetherfall 3D Mode
+
+		Configs: {
+			AetherfallConfig: {
+				DisplayName: Aetherfall FPS Settings
+
+				QualityTier: {
+					Label: Quality Tier (0=Low, 1=Medium, 2=High)
+					Tooltip: Controls resolution scaling, view distance, and lighting quality.
+				}
+
+				BasicWetStone: {
+					Label: Basic wet stone (compatibility)
+					Tooltip: If 3D closes on entry, enable this before entering. Uses standard stone instead of the advanced wet-stone shader. Other effects keep their current quality.
+				}
+
+				FieldOfView: {
+					Label: Field of View (Degrees)
+					Tooltip: Vertical perspective FOV for the 3D camera.
+				}
+
+				MouseSensitivity: {
+					Label: Mouse Look Sensitivity
+					Tooltip: Desktop mouse rotation speed.
+				}
+
+				TouchSensitivity: {
+					Label: Touch Look Sensitivity
+					Tooltip: Touchscreen right-side drag rotation speed.
+				}
+
+				HeadBobbing: {
+					Label: Walking camera bob
+					Tooltip: Opt in to gentle camera motion when walking or sprinting. Off keeps the camera steady.
+
+				}
+
+				InvertY: {
+					Label: Invert Look Y Axis
+					Tooltip: Inverts vertical camera pitch.
+				}
+
+				SafeAreaPaddingPx: {
+					Label: Screen Safe Area Padding (px)
+					Tooltip: Horizontal inset for rounded corners and punch-hole cameras.
+				}
+
+				StormWeather: {
+					Label: Canyon Storm
+					Tooltip: Enables rain, lightning, and wet-surface lighting. Turn it off for clear twilight.
+				}
+
+				OpeningCameraPan: {
+					Label: Signal Gate opening camera
+					Tooltip: Briefly pans from the lantern to the basin on entry. Move or look to take control immediately. Disable for a stationary opening.
+				}
+
+				ShowPerfHud: {
+					Label: Show Performance & Diagnostics HUD
+					Tooltip: Displays FPS, frame time, resolution, coordinates, and input status.
+				}
+
+				ShowEntryButton: {
+					Label: Show In-Game Entry Button
+					Tooltip: Displays a tappable button in Terraria HUD to launch Aetherfall 3D without a keyboard.
+				}
+			}
+		}
+	}
+}
+
+Keybinds.ToggleAetherfall.DisplayName: Toggle Aetherfall
+
+Configs: {
+	AetherfallConfig: {
+		DisplayName: Aetherfall Config
+
+		QualityTier: {
+			Label: Quality Tier
+			Tooltip: ""
+		}
+
+		BasicWetStone: {
+			Label: Basic wet stone (compatibility)
+			Tooltip: If 3D closes on entry, enable this before entering. Uses standard stone instead of the advanced wet-stone shader. Other effects keep their current quality.
+		}
+
+		FieldOfView: {
+			Label: Field Of View
+			Tooltip: ""
+		}
+
+		MouseSensitivity: {
+			Label: Mouse Sensitivity
+			Tooltip: ""
+		}
+
+		TouchSensitivity: {
+			Label: Touch Sensitivity
+			Tooltip: ""
+		}
+
+		HeadBobbing: {
+			Label: Walking camera bob
+			Tooltip: Opt in to gentle camera motion when walking or sprinting. Off keeps the camera steady.
+
+		}
+
+		InvertY: {
+			Label: Invert Y
+			Tooltip: ""
+		}
+
+		SafeAreaPaddingPx: {
+			Label: Safe Area Padding Px
+			Tooltip: ""
+		}
+
+		OpeningCameraPan: {
+			Label: Signal Gate opening camera
+			Tooltip: Briefly pans from the lantern to the basin on entry. Move or look to take control immediately. Disable for a stationary opening.
+		}
+
+		ShowPerfHud: {
+			Label: Show Perf Hud
+			Tooltip: ""
+		}
+
+		ShowEntryButton: {
+			Label: Show Entry Button
+			Tooltip: ""
+		}
+	}
+}

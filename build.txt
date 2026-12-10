@@ -1,0 +1,7 @@
+displayName = Aetherfall FPS: Twilight Canyon
+author = Aetherfall Team
+version = 0.2.130
+side = Client
+hideCode = false
+hideResources = false
+includeSource = true
